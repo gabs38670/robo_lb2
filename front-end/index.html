@@ -1,0 +1,48 @@
+
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Robot Monitor - Real Time</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="./script.js" defer></script>
+
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Painel de Controle do Robô</h1>
+            <div><span class="pulse"></span> Sistema Online - SSE Conectado</div>
+        </header>
+
+        <main>
+            <div class="status-card">
+                <span class="status-label">Status Atual</span>
+                <span id="robot-status">Aguardando dados...</span>
+                
+                <div class="bits-container" id="led-panel">
+                    </div>
+            </div>
+
+            <div class="history-card">
+                <div class="history-title">
+                    <span>HISTÓRICO DE ATIVAÇÃO (RAMPAS)</span>
+                    <small style="cursor:pointer; color: var(--accent);" onclick="document.getElementById('log-content').innerHTML=''">Limpar</small>
+                </div>
+                <div id="log-content">
+                    <div style="color: #64748b;">Aguardando detecção de rampas...</div>
+                </div>
+            </div>
+
+            <div class="footer-info">
+                <span>Última atualização: <b id="last-update">-</b></span>
+                <span>Porta: 3001</span>
+            </div>
+        </main>
+    </div>
+
+
+</body>
+</html>
